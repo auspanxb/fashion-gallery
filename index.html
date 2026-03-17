@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时尚摄影画廊 | Fashion Photography Gallery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #fff 0%, #888 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+        }
+        
+        .date {
+            color: #888;
+            margin-top: 20px;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .photo-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            aspect-ratio: 3/4;
+            background: #111;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        
+        .photo-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+        
+        .photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .photo-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .photo-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 30px 20px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .photo-card:hover .photo-overlay {
+            opacity: 1;
+        }
+        
+        .photo-overlay p {
+            font-size: 0.8rem;
+            color: #ccc;
+            line-height: 1.5;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #444;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+        }
+        
+        footer a {
+            color: #666;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        footer a:hover {
+            color: #fff;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.5rem;
+                letter-spacing: 4px;
+            }
+            
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                padding: 20px;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Fashion</h1>
+        <p class="subtitle">Photography Gallery</p>
+        <p class="date" id="currentDate"></p>
+    </header>
+    
+    <main class="gallery" id="gallery">
+    </main>
+    
+    <footer>
+        <p>每日更新 · Updated Daily</p>
+        <p style="margin-top: 10px;">Images from <a href="https://www.pinterest.com" target="_blank">Pinterest</a></p>
+    </footer>
+    
+    <script>
+        // Fashion photography images data - 按类别排序
+        const photos = [
+            {"src": "https://i.pinimg.com/736x/c1/2d/fb/c12dfb866eb8c5ce8974893ccda74217.jpg", "alt": "a woman in a long dress standing next to a table with flowers on it and a painting behind her", "category": "warm"},
+            {"src": "https://i.pinimg.com/736x/5e/59/40/5e5940cf3b19ada630c6e7e8a5f3a1d5.jpg", "alt": "a woman in a red shirt and maroon skirt is dancing with her hands out to the side", "category": "warm"},
+            {"src": "https://i.pinimg.com/736x/6d/02/fe/6d02fe6adbe02dab6084d407f137850a.jpg", "alt": "a woman in an orange coat is walking down some stairs with her hands on her hips", "category": "urban"},
+            {"src": "https://i.pinimg.com/736x/48/c7/39/48c739c6f779b1c77896b8c06a419921.jpg", "alt": "a woman standing on the side of a road next to a red car and tall buildings", "category": "urban"},
+            {"src": "https://i.pinimg.com/736x/84/0e/b4/840eb4db93837437233e37f5c3192ad5.jpg", "alt": "Fashionable woman in oversized leather jacket and red heels on urban street", "category": "urban"},
+            {"src": "https://i.pinimg.com/736x/08/2f/fe/082ffe7f304ddb9944902944a10ebaea.jpg", "alt": "a woman in grey pants and black boots is dancing", "category": "dynamic"},
+            {"src": "https://i.pinimg.com/736x/8c/52/26/8c52265e02271c320eb6a9af69c40a55.jpg", "alt": "a man sitting on the floor in an elevator with his feet propped up against the wall", "category": "lifestyle"},
+            {"src": "https://i.pinimg.com/736x/e7/b1/d4/e7b1d4e7310f05522f04fe0cec68d4a8.jpg", "alt": "a woman in black pants and green bracelets holding a cell phone", "category": "lifestyle"}
+        ];
+        
+        // Set current date
+        const dateEl = document.getElementById('currentDate');
+        const now = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' };
+        dateEl.textContent = now.toLocaleDateString('zh-CN', options);
+        
+        // Render photos
+        const gallery = document.getElementById('gallery');
+        photos.forEach((photo, index) => {
+            const card = document.createElement('div');
+            card.className = 'photo-card';
+            card.innerHTML = `
+                <img src="${photo.src}" alt="${photo.alt}" loading="lazy">
+                <div class="photo-overlay">
+                    <p>${photo.alt}</p>
+                </div>
+            `;
+            gallery.appendChild(card);
+        });
+    </script>
+</body>
+</html>

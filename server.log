@@ -1,0 +1,88 @@
+127.0.0.1 - - [16/Mar/2026 16:46:10] "GET / HTTP/1.1" 200 -
+69.33.13.240 - - [16/Mar/2026 16:47:09] "GET / HTTP/1.1" 200 -
+69.33.13.240 - - [16/Mar/2026 16:47:10] code 404, message File not found
+69.33.13.240 - - [16/Mar/2026 16:47:10] "GET /favicon.ico HTTP/1.1" 404 -
+69.33.13.240 - - [16/Mar/2026 16:48:58] "GET / HTTP/1.1" 304 -
+69.33.13.240 - - [16/Mar/2026 16:49:17] "GET / HTTP/1.1" 304 -
+204.76.203.30 - - [16/Mar/2026 17:13:55] code 404, message File not found
+204.76.203.30 - - [16/Mar/2026 17:13:55] "GET http://ip-api.com/json/ HTTP/1.1" 404 -
+149.86.227.60 - - [16/Mar/2026 17:28:36] "GET / HTTP/1.1" 200 -
+69.33.13.240 - - [16/Mar/2026 17:46:09] "GET / HTTP/1.1" 304 -
+69.33.13.240 - - [16/Mar/2026 17:46:10] "GET / HTTP/1.1" 304 -
+69.33.13.240 - - [16/Mar/2026 17:46:26] "GET / HTTP/1.1" 304 -
+69.33.13.240 - - [16/Mar/2026 17:46:46] "GET / HTTP/1.1" 304 -
+65.49.1.52 - - [16/Mar/2026 17:55:01] "GET / HTTP/1.1" 200 -
+65.49.1.53 - - [16/Mar/2026 17:56:52] code 404, message File not found
+65.49.1.53 - - [16/Mar/2026 17:56:52] "GET /favicon.ico HTTP/1.1" 404 -
+65.49.1.63 - - [16/Mar/2026 17:59:27] code 404, message File not found
+65.49.1.63 - - [16/Mar/2026 17:59:27] "GET http://api.ipify.org/?format=json HTTP/1.1" 404 -
+65.49.1.64 - - [16/Mar/2026 17:59:45] code 501, message Unsupported method ('CONNECT')
+65.49.1.64 - - [16/Mar/2026 17:59:45] "CONNECT www.shadowserver.org:443 HTTP/1.1" 501 -
+65.49.1.52 - - [16/Mar/2026 18:00:11] code 404, message File not found
+65.49.1.52 - - [16/Mar/2026 18:00:11] "GET /geoserver/web/ HTTP/1.1" 404 -
+198.235.24.136 - - [16/Mar/2026 18:30:12] code 400, message Bad request version ('À\\x13À')
+198.235.24.136 - - [16/Mar/2026 18:30:12] "\x16\x03\x01\x00î\x01\x00\x00ê\x03\x032¸\x92\x1aúòLb\x8eº|ÜÕ}Ñ\x9c\x98Uù7TðÇ&5\x00EMRFí\x14 \x03\x14|\x95S§\x89Ý²»@\x9eù\x7f\x84/Í?ê<²ªÃ\x80¨Û\x1d§,°Ç²\x00&À+À/À,À0Ì©Ì¨À\x09À\x13À" 400 -
+198.235.24.136 - - [16/Mar/2026 18:30:13] code 400, message Bad request version ('À(À$À\\x14À')
+198.235.24.136 - - [16/Mar/2026 18:30:13] "\x16\x03\x01\x00Ê\x01\x00\x00Æ\x03\x03pÕkân&\x137\x8a_YÓÐ\x1d-\x12\x18SU(\x9f3ÓV Ö\x17\x9a\x17Î¥í\x00\x00hÌ\x14Ì\x13À/À+À0À,À\x11À\x07À'À#À\x13À\x09À(À$À\x14À" 400 -
+37.34.178.166 - - [16/Mar/2026 18:47:39] code 400, message Bad request version ('\\x9e\\x00\\x01\\x14Ì¨Ì©ÌªÀ,À0\\x00\\x9fÀ\\xadÀ\\x9fÀ$À(\\x00kÀ')
+37.34.178.166 - - [16/Mar/2026 18:47:39] "\x16\x03\x01\x01\x89\x01\x00\x01\x85\x03\x03i·Þ*g\x1c­JVLìÞ\x0d\x9f\x00VzÍôQý\x9b\x13\x12zO×^Ã0\x1c\x9e\x00\x01\x14Ì¨Ì©ÌªÀ,À0\x00\x9fÀ­À\x9fÀ$À(\x00kÀ" 400 -
+176.65.149.215 - - [16/Mar/2026 20:27:52] code 501, message Unsupported method ('CONNECT')
+176.65.149.215 - - [16/Mar/2026 20:27:52] "CONNECT google.com:443 HTTP/1.1" 501 -
+149.86.227.60 - - [16/Mar/2026 20:41:53] "GET / HTTP/1.1" 200 -
+204.76.203.30 - - [16/Mar/2026 21:05:03] code 404, message File not found
+204.76.203.30 - - [16/Mar/2026 21:05:03] "GET http://ip-api.com/json/ HTTP/1.1" 404 -
+150.31.133.228 - - [16/Mar/2026 21:36:02] code 501, message Unsupported method ('POST')
+150.31.133.228 - - [16/Mar/2026 21:36:02] "POST /goform/set_LimitClient_cfg HTTP/1.1" 501 -
+69.33.13.240 - - [16/Mar/2026 21:50:11] code 404, message File not found
+69.33.13.240 - - [16/Mar/2026 21:50:11] "GET /favicon.ico HTTP/1.1" 404 -
+69.33.13.240 - - [16/Mar/2026 21:50:12] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [16/Mar/2026 22:25:26] "GET / HTTP/1.1" 200 -
+14.31.161.172 - - [16/Mar/2026 22:30:23] "GET / HTTP/1.1" 200 -
+14.31.161.172 - - [16/Mar/2026 22:30:25] code 404, message File not found
+14.31.161.172 - - [16/Mar/2026 22:30:25] "GET /favicon.ico HTTP/1.1" 404 -
+14.31.161.172 - - [16/Mar/2026 22:30:47] code 404, message File not found
+14.31.161.172 - - [16/Mar/2026 22:30:47] "GET /favicon.ico HTTP/1.1" 404 -
+14.31.161.172 - - [16/Mar/2026 22:30:50] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('14.31.161.172', 21086)
+----------------------------------------
+Exception occurred during processing of request from ('14.31.161.172', 21085)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/http/server.py", line 1311, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/usr/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/usr/lib/python3.12/socketserver.py", line 692, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/http/server.py", line 1311, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+  File "/usr/lib/python3.12/http/server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socketserver.py", line 761, in __init__
+    self.handle()
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/server.py", line 436, in handle
+    self.handle_one_request()
+ConnectionResetError: [Errno 104] Connection reset by peer
+  File "/usr/lib/python3.12/http/server.py", line 404, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+----------------------------------------
+69.33.13.240 - - [16/Mar/2026 22:38:02] "GET / HTTP/1.1" 304 -
